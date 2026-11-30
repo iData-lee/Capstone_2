@@ -1,4 +1,4 @@
-# Capstone_2 - - EmporiUm Student Bookstore (Florida & Maine, Cross Regions) Analysis
+# Capstone_2 - EmporiUm Student Bookstore (Florida & Maine, Cross Regions) Analysis
 
 ## Project Overview
 EmporiUm is a student bookstore chain that sells books, technology, art
