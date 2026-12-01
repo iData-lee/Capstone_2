@@ -11,4 +11,4 @@ data analyst for the **Florida and Maine** sales territories. I used VS Code to 
 - **Territory type:** ...... (in store or online)
 - **Territory Manager (ME):** Erbayne Middleton
 - **Territory Manager(FL):** Lana Ilana
-- **Data period:** 
+- **Data period:** Jan 2022 - Dec 2025
